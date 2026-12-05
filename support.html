@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TTCoach — Support</title>
+  <link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="nav-brand" href="index.html">
+        <span class="brand-mark">TT</span>
+        <span>TTCoach</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a class="active" href="support.html">Support</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <span class="badge">Help Center</span>
+      <h1>TTCoach Support</h1>
+      <p class="subtitle">Help with your account, match videos, drills, and squad connections.</p>
+    </section>
+
+    <section class="card">
+      <h2>Contact Support</h2>
+      <p>For technical support, bug reports, account assistance, or privacy inquiries, email our support team at <a class="email-link" href="mailto:appleteama0123@gmail.com">appleteama0123@gmail.com</a>.</p>
+      <div class="actions">
+        <a class="button" href="mailto:appleteama0123@gmail.com?subject=TTCoach%20Support%20Request">Email Support</a>
+        <button class="button secondary" type="button" onclick="copyEmail(this)">Copy Email</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Report a Bug In-App</h2>
+      <p>You can also submit bug reports directly inside TTCoach via <strong>Profile &rarr; Report a Bug</strong>.</p>
+    </section>
+
+    <section class="card">
+      <h2>Account &amp; Data Deletion</h2>
+      <ul>
+        <li>Open TTCoach and go to the <strong>Profile</strong> tab.</li>
+        <li>Select <strong>Delete Account</strong> and confirm to permanently remove your account and associated records.</li>
+        <li>If you cannot sign in to the app, email <a class="email-link" href="mailto:appleteama0123@gmail.com">appleteama0123@gmail.com</a> from your registered email address and we will assist you.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>&copy; 2026 TTCoach &middot; Support: <a href="mailto:appleteama0123@gmail.com">appleteama0123@gmail.com</a></span>
+      <span><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></span>
+    </div>
+  </footer>
+
+  <script>
+    function copyEmail(btn) {
+      navigator.clipboard.writeText("appleteama0123@gmail.com").then(function () {
+        var original = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(function () {
+          btn.textContent = original;
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>
