@@ -7,7 +7,7 @@ export default function Overview() {
   return (
     <div className="overview">
       <header className="hero enter">
-        <Image src="/table-tennis.webp" alt="" fill preload sizes="100vw" className="hero-photo" />
+        <Image src="/legal-policy-coach/table-tennis.webp" alt="" fill preload sizes="100vw" className="hero-photo" />
         <div className="hero-copy">
           <span className="eyebrow"><i aria-hidden="true" />Official resources</span>
           <h1>TTCoach <span>Legal &amp; Support</span></h1>
