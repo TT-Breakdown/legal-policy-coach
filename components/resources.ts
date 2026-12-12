@@ -1,4 +1,4 @@
-export const email = "appleteama0123@gmail.com";
+export const email = "support.tt06@gmail.com";
 export const resources = [
   {
     href: "/privacy", title: "Privacy Policy", icon: "shield",
